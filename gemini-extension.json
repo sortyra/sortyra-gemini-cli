@@ -1,0 +1,10 @@
+{
+  "name": "sortyra",
+  "version": "1.0.0",
+  "description": "Manage your online store's product feeds and move the store to a new platform with URL redirects.",
+  "mcpServers": {
+    "sortyra": {
+      "httpUrl": "https://app.sortyra.com/mcp"
+    }
+  }
+}
